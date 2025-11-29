@@ -1,0 +1,83 @@
+:root {
+    --color-primary: #FF00FF; /* Electric Pink/Magenta */
+    --color-secondary: #00FFCC; /* Neon Teal */
+    --color-background: #0D0D0D; /* Deep Black */
+    --color-text: #F0F0F0; /* Off-White */
+}
+
+body {
+    display: grid;
+    grid-template-columns: 250px 1fr; /* Fixed sidebar, flexible content */
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: 'Courier New', monospace;
+}
+
+/* Sidebar Styling (The Control Panel) */
+#sidebar {
+    background-color: #1A1A1A;
+    color: var(--color-text);
+    padding: 20px;
+    border-right: 2px solid var(--color-primary);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.title-loony {
+    color: var(--color-primary);
+    font-size: 1.5em;
+    text-shadow: 0 0 5px var(--color-primary); /* Neon effect */
+    animation: pulse 4s infinite; /* Subtle animation for "Loony" effect */
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+nav a {
+    color: var(--color-secondary);
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 5px;
+    border-left: 2px solid transparent;
+    transition: all 0.3s ease-in-out;
+}
+
+nav a:hover {
+    color: var(--color-primary);
+    border-left: 2px solid var(--color-secondary);
+    background-color: #2a2a2a;
+}
+
+/* Main Content Styling (The Jamboree) */
+#main-content {
+    padding: 40px;
+    background-color: var(--color-background);
+}
+
+.art-showcase img {
+    max-width: 100%;
+    height: auto;
+    border: 5px solid var(--color-secondary);
+    box-shadow: 0 0 15px rgba(0, 255, 204, 0.5); /* Neon shadow */
+    margin-bottom: 40px;
+}
+
+.introduction h2 {
+    color: var(--color-primary);
+    border-bottom: 1px dashed var(--color-primary);
+    padding-bottom: 10px;
+}
+
+/* Keyframe Animation for the Loony Title */
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.02); opacity: 0.8; }
+    100% { transform: scale(1); opacity: 1; }
+}
